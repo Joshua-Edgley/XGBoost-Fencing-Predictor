@@ -50,7 +50,7 @@ Training results are as follows:
     Log Loss: 0.535
     ROC-AUC: 0.807
 
-The results indicate that the model is more capable than just randomly guessing (~50%) and that without thresholding, the model is correctly favouring the correct label 81% of the time.
+The results indicate that the model is more capable than just randomly guessing (~50%), with a ROC-AUC of 0.81, indicating it ranks positive instances higher than negative ones 81% of the time.
 
 There is still room for improvement, indicated by the loss, meaning the model isn’t perfectly confident in all its predictions and sometimes assigns probabilities that don’t fully match the actual outcomes.
 
